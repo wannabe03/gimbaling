@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# Mac / 기타
+.DS_Store
+
+# ROS2 빌드 산출물 (혹시 이 폴더 안에 생기면)
+build/
+install/
+log/
